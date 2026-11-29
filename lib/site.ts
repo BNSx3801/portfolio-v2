@@ -199,8 +199,8 @@ export const proofOfWork: ProofSection[] = [
     ],
   },
   {
-    slug: "wireframes",
-    label: "Wireframes",
+    slug: "design",
+    label: "Designs & Wireframes",
     items: [
       {
         title: "ExamSeries",

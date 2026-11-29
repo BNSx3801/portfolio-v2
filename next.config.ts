@@ -40,6 +40,8 @@ const nextConfig: NextConfig = {
     return [
       // Research & Writings folded into Case-Studies/Research-Reports.
       { source: "/proof-of-work/research-writings/:path*", destination: "/proof-of-work/case-studies", permanent: true },
+      // Wireframes renamed to Design.
+      { source: "/proof-of-work/wireframes/:path*", destination: "/proof-of-work/design/:path*", permanent: true },
     ];
   },
   turbopack: {

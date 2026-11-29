@@ -842,7 +842,7 @@ header {
   }
 }
 
-/* Wireframes: the Figma embed or Paper canvas breaks out wider than the 683px text column. */
+/* Designs & Wireframes: the Figma embed or Paper canvas breaks out wider than the 683px text column. */
 .canvas-embed {
   --w: min(1120px, calc(100vw - 32px));
   position: relative;
